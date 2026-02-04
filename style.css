@@ -1,0 +1,388 @@
+/*ALTRO*/
+@font-face {
+    font-family: "Inter";
+    src: url("fonts/Inter-VariableFont_opsz_wght.ttf");
+}
+
+@font-face {
+    font-family: "Madimi";
+    src: url("fonts/MadimiOne-Regular.ttf");
+}
+
+@font-face {
+    font-family: "Hammer";
+    src: url("fonts/HammersmithOne-Regular.ttf");
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+}
+
+p{
+    font-size: 1.6vw;
+    font-family: "Inter", sans-serif;
+    margin: 0;
+}
+
+h1, h2{
+    font-weight: 600;
+    margin: 0;
+}
+
+small{
+    font-family: "Inter", sans-serif;
+    font-size: 11px;
+}
+/*ALTRO*/
+
+
+
+/*PRIMA PAGINA*/
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: clamp(30px, 3vw, 40px);;
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo img{
+    width: 58px;
+    height: 58px;
+}
+
+.logo h1{
+    font-family: "Madimi", cursive;
+    font-size: 64px;
+    font-weight: normal;
+}
+
+.resources{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 35px;
+    font-family: "Inter", sans-serif;
+}
+
+.links{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    padding-left: clamp(30px, 3vw, 40px);
+    padding-right: clamp(30px, 3vw, 40px);
+}
+.links a{
+    font-size: 16px;
+    width: max-content;
+}
+
+.icons{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+.icons img{
+    width: 32px;
+    height: 32px;
+    
+}
+
+.background{
+    width: 100%;
+    display: flex;
+    position: relative;
+}
+.background img{
+    width: 100%;
+    height: fit-content;
+}
+.title-align{
+    position: absolute;
+    top: 53%;
+    left: 10%;
+    right: 40%;
+    bottom: 50%;
+    height: fit-content;
+}
+.subtitle-align{
+    position: absolute;
+    top: 80%;
+    left: 3%;
+}
+.subtitle-align p{
+    font-family: "Inter", sans-serif;
+    font-size: 3vw;
+    font-weight: bold;
+    white-space: pre-line;
+}
+/*PRIMA PAGINA*/
+
+
+
+/*SECONDA PAGINA*/
+.text1{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 9vw;
+    font-family: "Hammer", sans-serif;
+    height: 100%;
+    position: absolute;
+    left: 10%;
+    white-space: pre-line;
+}
+
+.text1 h2{
+    font-size: 3vw;
+    font-weight: normal;
+}
+
+.text2{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    font-family: "Hammer", sans-serif;
+    position: absolute;
+    top: 25%;
+    bottom: 10%;
+    right: 3%;
+    white-space: pre-line;
+}
+/*SECONDA PAGINA*/
+
+
+
+/*TERZA PAGINA*/
+.separator{
+    background: url("immagini/pagina\ 2.png");
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position-x: right;
+    height: 60vw;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: end;
+}
+.separator p{
+    margin-right: 2vw;
+    font-weight: normal;
+    white-space: pre-line;
+}
+/*TERZA PAGINA*/
+
+
+
+/*QUARTA PAGINA*/
+.text3{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    font-family: "Hammer", sans-serif;
+    height: 100%;
+    position: absolute;
+    left: 32%;
+    top: 15%;
+    white-space: pre-line;
+}
+/*QUARTA PAGINA*/
+
+
+
+/*QUINTA PAGINA*/
+.vector{
+    background: url("immagini/vettore.png");
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: 30%;
+    bottom: 30%;
+    left: 10%;
+    right: 10%;
+}
+.vector p{
+    font-size: 1.2vw;
+    margin-bottom: 2vw;
+    white-space: pre-line;
+}
+/*QUINTA PAGINA*/
+
+
+
+/*FOOTER*/
+footer{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-top: 21px solid black;
+    padding: 30px;
+}
+.socials img{
+    width: 30px;
+    height: 30px;
+    margin: 10px;
+}
+
+.discover{
+    border: 1px solid black;
+    padding: 20px 70px 20px 70px;
+}
+.discover p{
+    font-size: 28px;
+    font-weight: 600;
+    margin: 0;
+}
+
+.contacts p{
+    font-size: 20px;
+}
+
+.copyright{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+/*FOOTER*/
+
+@media screen and (min-width: 0px) and (max-width: 620px) {
+    nav {
+        position: relative;
+    }
+
+    .links {
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 10px;
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .text2{
+        right: 1%;
+    }
+
+    .vector{
+        top: 20%;
+        bottom: 20%;
+    }
+    .vector p{
+        font-size: 1.5vw;
+    }
+
+    .contacts p{
+        font-size: 12px;
+    }
+    footer{
+        flex-direction: column;
+    }
+    
+    .discover p{
+        font-size: 14px;
+    }
+    .socials img{
+        width: 25px;
+        height: 25px;
+    }
+    .copyright{
+        align-items: center;
+    }
+    .copyright small{
+        font-size: 7px;
+    }
+}
+
+@media screen and (max-width: 920px) {
+    nav .logo img{
+        width: 28px;
+        height: 28px;
+    }
+    nav .logo h1{
+        font-size: 24px;
+    }
+
+    .links a{
+        font-size: 14px;
+    }
+    .icons img{
+        width: 15px;
+        height: 15px;
+    }
+
+    .separator p{
+        margin-right: 0.5vw;
+    }
+
+    .contacts p{
+        font-size: 14px;
+    }
+    .discover{
+        padding: 15px 20px 15px 20px;
+    }
+    .discover p{
+        font-size: 22px;
+    }
+    .socials img{
+        width: 25px;
+        height: 25px;
+    }
+    .copyright{
+        align-items: center;
+    }
+    .copyright small{
+        font-size: 9px;
+    }
+}
+
+@media screen and (min-width: 921px) and (max-width: 1200px) {
+    nav .logo img{
+        width: 40px;
+        height: 40px;
+    }
+    nav .logo h1{
+        font-size: 42px;
+    }
+    .icons img{
+        width: 20px;
+        height: 20px;
+    }
+
+    .contacts p{
+        font-size: 18px;
+    }
+    .discover{
+        padding: 15px 50px 15px 50px;
+    }
+    .discover p{
+        font-size: 26px;
+    }
+    .socials img{
+        width: 25px;
+        height: 25px;
+    }
+    .copyright{
+        align-items: center;
+    }
+    .copyright small{
+        font-size: 10px;
+    }
+}
